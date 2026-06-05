@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "info-net"
+version = "1.0.0"
+description = "Information content & synergy of KEGG organism networks (normalised eigenvector-centrality entropy)"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "networkx>=3.0",
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "requests>=2.28",
+    "pandas>=1.5",
+]
+
+[project.optional-dependencies]
+notebook = ["seaborn>=0.12", "matplotlib>=3.6", "tqdm>=4.0", "jupyter"]
+
+[tool.setuptools]
+packages = ["info_net"]
